@@ -1,0 +1,15 @@
+# .NET 构建产物
+bin/
+obj/
+artifacts/
+publish/
+
+# IDE / 工具
+.vs/
+.idea/
+.trae/
+*.user
+*.suo
+
+# 运行时快照（不应入库）
+*.snapshot.json
