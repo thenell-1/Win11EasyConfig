@@ -75,10 +75,15 @@ public sealed class SnapshotStore
     public string ReadRaw(string tweakId)
         => File.ReadAllText(Path.Combine(_directory, tweakId + ".snap"), Encoding.UTF8);
 
-    /// <summary>解析快照文件。兼容 v1（4 列，无 kind）与 v2（5 列）格式。</summary>
+    /// <summary>解析快照文件。文件不存在返回空集；兼容 v1（4 列，无 kind）与 v2（5 列）格式。</summary>
     public IReadOnlyList<SnapshotEntry> Load(string tweakId)
     {
         string path = Path.Combine(_directory, tweakId + ".snap");
+        if (!File.Exists(path))
+        {
+            return Array.Empty<SnapshotEntry>();
+        }
+
         var entries = new List<SnapshotEntry>();
 
         foreach (string line in File.ReadLines(path))

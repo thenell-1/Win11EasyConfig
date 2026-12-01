@@ -2,5 +2,6 @@
   <Folder Name="/src/">
     <Project Path="src/Win11EasyConfig.Core/Win11EasyConfig.Core.csproj" />
     <Project Path="src/Win11EasyConfig.App/Win11EasyConfig.App.csproj" />
+    <Project Path="src/Win11EasyConfig.Core.Tests/Win11EasyConfig.Core.Tests.csproj" />
   </Folder>
 </Solution>
