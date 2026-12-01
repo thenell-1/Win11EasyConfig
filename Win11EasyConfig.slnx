@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Win11EasyConfig.Core/Win11EasyConfig.Core.csproj" />
+    <Project Path="src/Win11EasyConfig.App/Win11EasyConfig.App.csproj" />
+  </Folder>
+</Solution>
